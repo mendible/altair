@@ -74,3 +74,4 @@ def test_spec_to_html_olli(spec):
     assert (
         "withoutDescriptions({...spec, config: {aria: false, ...spec.config}})" in html
     )
+    
